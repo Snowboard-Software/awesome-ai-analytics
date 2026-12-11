@@ -80,6 +80,7 @@ Disclaimer: this repo is maintained by the organization behind Dot.
 | 🪦 DataGPT (shut down 2025) |  |  |  |  |  | ✅ |  |  |  |  |
 | <details><summary>[Bonnard](https://bonnard.dev)</summary>Open-source agentic schema for reliable data outputs. Define metrics once, query governed data from any warehouse via MCP, REST, or SQL.</details> | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  | Snowflake, BigQuery, Databricks, PostgreSQL, DuckDB |
 | <details><summary>[Helix](https://helix.app.nz/)</summary>AI data analyst that turns CSVs and datasets into insights, automated reports, and natural-language text-to-chart visualizations.</details> | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
+| <details><summary>[Improvado AI Agent](https://improvado.io/products/ai-agent)</summary>Answers questions about connected marketing data and compares campaign spend, conversions, and acquisition costs across channels.</details> |  |  |  |  |  | ✅ |  |  |  |  |
 | <details><summary>[Lumenn AI](https://lumenn.ai/)</summary>AI-augmented analytics platform that turns natural language into instant insights, visualizations, and dashboards over sources like Snowflake, BigQuery, PostgreSQL, and Redshift.</details> | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
 
 
