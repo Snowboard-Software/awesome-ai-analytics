@@ -87,6 +87,7 @@ Disclaimer: this repo is maintained by the organization behind Dot.
 
 Honourable Mentions of established tools that integrate AI and Natural Language Interfaces:
 - [Veezoo](https://www.veezoo.com/)
+- [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
   
 
 ## Models Optimized for Text 2 SQL (historical)
